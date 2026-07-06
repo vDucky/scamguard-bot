@@ -1,0 +1,14 @@
+{
+  "_comment": "This is auto-generated per guild at data/guilds/<guild_id>.json. Don't edit this file directly.",
+  "enabled": true,
+  "action": "timeout",
+  "timeout_minutes": 1440,
+  "log_channel_id": null,
+  "ping_role_ids": [],
+  "excluded_role_ids": [],
+  "excluded_member_ids": [],
+  "hash_threshold": 10,
+  "ocr_score_threshold": 3,
+  "known_hashes": [],
+  "dm_message": "Your account appears to be compromised. Please make sure your account is secured (enable 2FA, change your password, and review connected apps) before rejoining the server."
+}
